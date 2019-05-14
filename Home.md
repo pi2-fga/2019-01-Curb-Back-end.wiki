@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/pi2-fga/2019-01-Curb-Back-end/images/logo_curb.png" width="350px")
+</p></br>
+
 ## Projeto CURB
 Bem vindo à Wiki do Projeto do CURB! 
 
