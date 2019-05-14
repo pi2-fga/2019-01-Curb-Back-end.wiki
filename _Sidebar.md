@@ -1,4 +1,4 @@
-![CURB Logo](https://raw.githubusercontent.com/wiki/pi2-fga/2019-Curb-Front-End-Web/images/logo_curb.png)
+![CURB Logo](https://raw.githubusercontent.com/wiki/pi2-fga/2019-01-Curb-Back-end/images/logo_curb.png)
 
 ##### **Sprints**
 
