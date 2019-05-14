@@ -14,7 +14,7 @@
 ## Backlog
 
 | **Issue** | **Nome** | **Responsáveis** |
-| ------ | ------------ | :---: | ---------------- |       
+| ------ | ------------ |  ---------------- |       
 | **#01**   | Eu, como administrador, desejo poder visualizar estatísticas da máquina Curb, para visualizar consumos de tinta e bateria e distância total percorrida. | Victor e Gustavo
 | **#02** | Eu, como supervisor, desejo poder visualizar quando os dados foram atualizado | Iolane e Thiago
 
