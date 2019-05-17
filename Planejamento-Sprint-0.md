@@ -15,8 +15,8 @@
 
 | **Issue** | **Nome** | **Responsáveis** |
 | ------ | ------------ |  ---------------- |       
-| **#01**   | Eu, como administrador, desejo poder visualizar estatísticas da máquina Curb, para visualizar consumos de tinta e bateria e distância total percorrida. | Iolane e Thiago
-| **#02** | Eu, como supervisor, desejo poder visualizar quando os dados foram atualizado | Victor e Gustavo
+| **#[01](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/1)**   | Eu, como administrador, desejo poder visualizar estatísticas da máquina Curb, para visualizar consumos de tinta e bateria e distância total percorrida. | Iolane e Thiago
+| **#[02](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/2)** | Eu, como supervisor, desejo poder visualizar quando os dados foram atualizado | Victor e Gustavo
 
 
 ## Presença
