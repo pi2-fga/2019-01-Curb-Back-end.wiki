@@ -10,6 +10,6 @@ Bem vindo à Wiki do Projeto do CURB!
 | Nome |  cargo  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
 |Gustavo Braz|desenvolvedor|gustavo.unb27@gmail.com|[@gustavo2795](https://github.com/gustavo2795)|  
-|Iolane Andrade|desenvolvedor|andrade.icaa@gmail.com|[@IolaneCaroline](https://github.com/IolaneAndrade)|  
+|Iolane Andrade|desenvolvedora|andrade.icaa@gmail.com|[@IolaneCaroline](https://github.com/IolaneAndrade)|  
 |Thiago Félix|desenvolvedor|thiago.19.rafael@gmail.com|[@thiagotrfm](https://github.com/Thiagotrfm)|    
 |Victor Hugo|diretor técnico|mrvictorunb@gmail.com|[@MrVictor42](https://github.com/MrVictor42)|   
