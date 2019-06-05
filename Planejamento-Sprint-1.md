@@ -17,7 +17,7 @@
 | ------ | ------------ |  ---------------- |       
 | **#[03](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/3)**   | Eu, como administrador, desejo poder realizar login no sistema, mas usufruir das funcionalidades do mesmo. | Victor e Gustavo
 | **#[04](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/4)** | Eu, como administrador, desejo que o aplicativo possa ler o QRCode das máquinas CURBs. | Victor e Gustavo
-| **#[04](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/5)** |Eu, como administrador, desejo poder realizar login no sistema, mas usufruir das funcionalidades do mesmo. | Iolane e Thiago
+| **#[05](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/5)** |Eu, como administrador, desejo poder realizar login no sistema, mas usufruir das funcionalidades do mesmo. | Iolane e Thiago
 
 ## Presença
 
