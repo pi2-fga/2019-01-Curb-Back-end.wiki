@@ -25,6 +25,6 @@
 Aluno | Presente 
 :-----: | :--------: 
 Gustavo Braz | :white_check_mark:
-Iolane Caroline | :x:
+Iolane Caroline | :+1: 
 Thiago Félix | :white_check_mark:
 Victor Mota | :white_check_mark: 
