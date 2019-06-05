@@ -15,4 +15,5 @@
 | ------ | ------------ |  ---------------- |       
 | **#[06](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/6)**   | Eu, como administrador, desejo visualizar uma lista dos meus carrinhos para acessá-los individualmente| Iolane e Thiago
 | **#[08](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/8)** |Eu, como administrador, desejo adicionar um carrinho ao sistema para ter acesso ao seu painel de controle | Iolane e Thiago
+| **#[14](https://github.com/pi2-fga/2019-Curb-Front-End-Web/issues/14)** |Documentar API | Iolane e Thiago
 
