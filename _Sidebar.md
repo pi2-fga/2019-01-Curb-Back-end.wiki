@@ -8,3 +8,5 @@
   - [Planejamento](https://github.com/pi2-fga/2019-01-Curb-Back-end/wiki/Planejamento-Sprint-0)
 * **Sprint 1**
   - [Planejamento](https://github.com/pi2-fga/2019-01-Curb-Back-end/wiki/Planejamento-Sprint-1)
+* **Sprint 2**
+  - [Planejamento](https://github.com/pi2-fga/2019-01-Curb-Back-end/wiki/Planejamento-Sprint-2)
