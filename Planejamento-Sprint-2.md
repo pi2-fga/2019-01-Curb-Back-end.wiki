@@ -1,12 +1,12 @@
-# Planejamento da Sprint 1
+# Planejamento da Sprint 2
 
 ## Período
 
-*  28/05 à 04/05
+*  Inicio: 28/05
+*  Final: 04/05
 
 ## Objetivo 
 
-<p align = "justify"><b>Data</b>: 28/05
 <p align = "justify"><b>Descrição</b>: A sprint 2 tem como objetivo o desenvolvimento de novas issues do front-end, documentação da API e inicio do desenvolvimento da API.
 
 ## Backlog
